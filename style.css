@@ -1,0 +1,104 @@
+body {
+    background-image: url('fotos/pexels-pixabay-256517.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    background-color: aliceblue;
+}
+
+h1 {
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    color: white;
+}
+
+input {
+    width: 90px;
+}
+
+div#mate {
+    text-align: center;
+    width: 200px;
+    align-items: center;
+}
+
+div#global {
+    display: flex;
+    align-items: center;
+    margin: auto;
+    width: 660px;
+    background-color: rgba(226, 226, 226, 0.596);
+}
+
+#cal {
+    background-color: white;
+    padding: 10px;
+    min-height: 60px;
+    line-height: 60px;
+    margin-top: 90px;
+    text-align: center;
+    border-radius: 9px;
+}
+
+button {
+    padding: 5px;
+    border-radius: 8px;
+    color: white;
+    font-size: 17px;
+    margin-bottom: 90px;
+    background-color: rgb(231, 15, 15);
+    border: none;
+    cursor: pointer;
+}
+
+.adiciona {
+    background-color: green;
+    border-radius: 7px;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.secction {
+    margin-left: 40px;
+    width: 200px;
+    display: block;
+    gap: 10px;
+}
+
+#update {
+    
+    margin-bottom: 91em;
+    background-color: white;
+    width: 500px;
+    height: 300px;
+    /* 🔹 começa escondida */
+    position: fixed;
+    /* 🔹 fica sobre tudo */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* 🔹 centraliza */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+    /* 🔹 garante que fique por cima */
+}
+
+.pop-poup {
+    text-align: center;
+    margin-top: 70px;
+}
+#fechar{
+    display: block;
+    margin: auto;
+    padding: 9px;
+}
+.hide{
+    display: none;
+}

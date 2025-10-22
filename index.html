@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<!-- html 5 -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=BBH+Sans+Bogle&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link rel="shortcut icon" href="fotos/favicon-16x16.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <title>Calcular media</title>
+
+</head>
+
+<body>
+  <h1>Calculo </h1>
+
+  <div id="global">
+    <div id="mate">
+      <p>Biologia <input class="inputs" type="number" id="bio"></input> </br></p>
+
+      <p>ed.Fisica <input class="inputs" type="number" id="edf"></input></p>
+
+      <p>Física <input class="inputs" type="number" id="fis"></input></p>
+
+      <p>Geografia <input class="inputs" type="number" id="geo"></input></p>
+
+      <p>História <input class="inputs" type="number" id="his"></input></p>
+
+      <p>Química <input class="inputs" type="number" id="qui"></input></p>
+
+      <p>Sociologia<input class="inputs" type="number" id="soc"></input></p>
+
+      <p>Filosofia <input class="inputs" type="number" id="fil"></input></p>
+
+      <p>Matematica <input class="inputs" type="number" id="mat"></input></p>
+
+      <p>Português <input class="inputs" type="number" id="pot"></input></p>
+
+      <p>Espanhol <input class="inputs" type="number" id="esp"></input>
+      </p>
+      <p>Inglês <input class="inputs" type="number" id="ing"></input></p>
+
+    </div>
+
+    <div class="secction">
+      <button onclick="mostrar()" class="adiciona">Adicionar matéria</button>
+      <button onclick="somar()">Gerar Média</button>
+      <div id="cal">MÉDIA
+
+      </div>
+
+    </div>
+
+  </div>
+  <div id="update" class="hide">
+    <button id="fechar" onclick="mostrar()">=</button>
+    <p class="pop-poup">
+
+      <label for="name">Materia</label>
+      <input type="text" name="materia" id="disc">
+      <label for="nota"> Nota</label>
+      <input type="number" name="numero" id="num" max="10" min="0">
+      <input type="button" value="Adicionar" onclick="adicionar()" class="adiciona">
+    </p>
+  </div>
+  <script src="script.js">
+
+  </script>
+
+
+
+</body>
+
+</html>
